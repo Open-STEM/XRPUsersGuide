@@ -76,7 +76,7 @@ XRPCode
 -------
 
 
-`XRPCode <https://xrpcode.wpi.edu/staging>`_ is the recommended programming tool for the XRP. It is a web-based
+`XRPCode <https://xrpcode.wpi.edu>`_ is the recommended programming tool for the XRP. It is a web-based
 tool designed specifically for the XRP and supports programming in either Python or Blockly. The Python editor includes
 full syntax checking and prompts for XRPLib API functions and parameters. Through XRPCode, files can be saved to the 
 XRP or, for access to files while disconnected from the XRP, to Google Drive. 
