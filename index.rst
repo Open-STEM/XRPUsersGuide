@@ -27,13 +27,6 @@ browser does not redirect automatically, follow that link.
 .. toctree::
    :maxdepth: 1
    :hidden:
-   :caption: Using XRPCode V1
-
-   course/XRPCode.rst
-
-.. toctree::
-   :maxdepth: 1
-   :hidden:
    :caption: Using XRPCode
 
    course/XRPCodeV2.rst
